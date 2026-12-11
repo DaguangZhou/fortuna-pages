@@ -3,48 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Celestia — Privacy Policy</title>
+    <title>Celestia — Support &amp; Privacy Policy</title>
     <style>
+        :root { --bg: #fafafa; --card: #ffffff; --text: #18181b; --muted: #52525b; --accent: #4f46e5; --border: #e4e4e7; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #222; max-width: 820px; margin: 0 auto; padding: 40px 20px; background: #fafafa; }
-        h1 { font-size: 2rem; margin-bottom: 8px; color: #111; }
-        h2 { font-size: 1.25rem; margin-top: 32px; margin-bottom: 12px; color: #111; }
-        p, li { font-size: 0.98rem; margin-bottom: 12px; color: #333; }
-        ul { padding-left: 24px; }
-        .date { color: #666; font-size: 0.9rem; margin-bottom: 28px; }
-        a { color: #5b21b6; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; line-height: 1.72; color: var(--text); background: var(--bg); padding: 36px 20px 64px; }
+        .wrap { max-width: 820px; margin: 0 auto; }
+        .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+        .brand { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.14em; }
+        .langs { display: flex; gap: 8px; }
+        .lang-btn { border: 1px solid var(--border); background: var(--card); color: var(--muted); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all .15s; }
+        .lang-btn.active { background: var(--text); color: #fff; border-color: var(--text); }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; margin-bottom: 20px; }
+        h1 { font-size: 1.75rem; margin-bottom: 6px; }
+        h2 { font-size: 1.15rem; margin-top: 24px; margin-bottom: 10px; }
+        p, li { font-size: 0.96rem; color: #3f3f46; margin-bottom: 10px; }
+        ul { padding-left: 22px; }
+        .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 18px; }
+        .badge { display: inline-block; background: #eef2ff; color: var(--accent); font-weight: 700; font-size: 0.78rem; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+        a { color: var(--accent); text-decoration: none; font-weight: 600; }
+        a:hover { text-decoration: underline; }
+        .section { display: none; }
+        .section.active { display: block; }
     </style>
 </head>
 <body>
-    <h1>Celestia Privacy Policy</h1>
-    <p class="date">Last Updated: December 8, 2026</p>
+<div class="wrap">
+    <div class="topbar">
+        <div class="brand">CELESTIA</div>
+        <div class="langs">
+            <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+            <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+            <button class="lang-btn" onclick="setLang('zh', this)">中文</button>
+        </div>
+    </div>
 
-    <p>Celestia ("we", "our", or "the App") is built from the ground up as a <strong>100% offline, privacy-first</strong> application. Your personal life, birth charts, and reflections belong exclusively to you.</p>
+    <!-- ENGLISH -->
+    <div id="sec-en" class="section active">
+        <div class="card">
+            <span class="badge">100% OFFLINE · ZERO TRACKING</span>
+            <h1>Celestia Support &amp; Privacy Policy</h1>
+            <p class="meta">Last Updated: December 11, 2026 · iOS &amp; iPadOS</p>
+            <p>Celestia is a 100% offline astrology, planetary ephemeris (JPL J2000), and daily tarot reflection app. Your birth charts, synastry comparisons, and personal Grimoire readings belong exclusively to you.</p>
+            <h2>Support &amp; FAQ</h2>
+            <ul>
+                <li><strong>Does Celestia require an account or internet?</strong> No. Every astronomical calculation, natal wheel, synastry comparison, and tarot pull runs locally on your device.</li>
+                <li><strong>How do I switch language?</strong> Open <em>Profile &rarr; Language</em> to toggle seamlessly between English, Japanese, and Chinese.</li>
+                <li><strong>How do I erase my local data?</strong> Open <em>Profile &rarr; Storage Management</em> inside Celestia or uninstall the app to permanently delete all local data.</li>
+                <li><strong>Contact Support:</strong> <a href="mailto:snowwolf_zdg@hotmail.com">snowwolf_zdg@hotmail.com</a></li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>1. Data Not Collected</h2>
+            <p><strong>We do not collect, transmit, store, or share any personal data.</strong> Celestia requires no registration, email, or sign-in, and contains zero third-party advertising SDKs, analytics trackers, or external telemetry.</p>
+            <h2>2. On-Device Local Storage</h2>
+            <p>All information you enter — custom nickname, birth date/time/coordinates, Grimoire readings, preferences, and local reminders — stays strictly inside your device's private application sandbox (local SQLite &amp; WebView storage) and never leaves your device.</p>
+            <h2>3. Local Notifications</h2>
+            <p>If you grant optional notification permissions, iOS schedules local transit reminders directly on-device with no remote push servers.</p>
+            <h2>4. Children's Privacy</h2>
+            <p>Because Celestia collects zero personal data from any user, no information is collected from children under 13.</p>
+            <h2>5. Contact Us</h2>
+            <p>Questions about privacy or support? Email <a href="mailto:snowwolf_zdg@hotmail.com">snowwolf_zdg@hotmail.com</a>.</p>
+        </div>
+    </div>
 
-    <h2>1. Data Not Collected</h2>
-    <p><strong>We do not collect, transmit, store, or share any personal data.</strong></p>
-    <ul>
-        <li>No account registration, email address, phone number, or sign-in is required.</li>
-        <li>All astronomical ephemeris calculations, natal charts, synastry charts, and Tarot readings run entirely on your device.</li>
-        <li>Celestia contains <strong>no third-party advertising SDKs, no analytics trackers, and no external telemetry</strong>.</li>
-    </ul>
+    <!-- JAPANESE -->
+    <div id="sec-ja" class="section">
+        <div class="card">
+            <span class="badge">完全オフライン・追跡ゼロ</span>
+            <h1>Celestia サポート＆プライバシーポリシー</h1>
+            <p class="meta">最終更新日：2026年12月11日 · iOS / iPadOS</p>
+            <p>Celestia は、本格的な JPL J2000 天文暦によるネイタル星盤、相性シナストリー、毎日のタロット神託を完全オフラインで提供するプライバシー重視のアプリです。</p>
+            <h2>サポート・よくある質問</h2>
+            <ul>
+                <li><strong>アカウント登録や通信は必要ですか？</strong> 不要です。すべての天体計算・タロットリーディングはお使いの端末内で完結します。</li>
+                <li><strong>言語の切り替え方法は？</strong>「マイページ → 言語」から日本語・英語・中国語をいつでも切り替えられます。</li>
+                <li><strong>ローカルデータの削除方法は？</strong>「マイページ → ストレージ管理」またはアプリ削除により完全に消去できます。</li>
+                <li><strong>お問い合わせ：</strong> <a href="mailto:snowwolf_zdg@hotmail.com">snowwolf_zdg@hotmail.com</a></li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>プライバシー方針（データ非収集）</h2>
+            <p><strong>当アプリは個人データを一切収集・送信・保存・共有しません。</strong>広告 SDK、解析トラッカー、外部テレメトリは一切含まれていません。入力された出生情報やグリモワール記録はすべて端末内のプライベートサンドボックスのみに保存されます。</p>
+        </div>
+    </div>
 
-    <h2>2. On-Device Local Storage</h2>
-    <p>Information you enter — such as your custom nickname, birth date/time/coordinates, saved Grimoire readings, preferences, and local transit reminders — is stored exclusively inside your device's private application sandbox (local SQLite database and WebView storage). None of this data ever leaves your device.</p>
-
-    <h2>3. Local Notifications</h2>
-    <p>If you grant optional notification permissions, iOS schedules local celestial transit reminders directly on your device without using remote push notification servers.</p>
-
-    <h2>4. Full Data Control &amp; Erasure</h2>
-    <p>You have complete control over your local data at all times. You may permanently erase all saved readings, birth chart inputs, and preferences at any time via <em>Profile &rarr; System &rarr; Erase Local Data</em> inside Celestia, or by uninstalling the App.</p>
-
-    <h2>5. Children's Privacy</h2>
-    <p>Because Celestia collects zero personal data from any user, we do not knowingly or unknowingly collect information from children under 13.</p>
-
-    <h2>6. Changes to This Policy</h2>
-    <p>If future versions of Celestia introduce optional online features, we will update this Privacy Policy and clearly disclose any changes prior to collection.</p>
-
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:support@helixos.dev">support@helixos.dev</a></p>
+    <!-- CHINESE -->
+    <div id="sec-zh" class="section">
+        <div class="card">
+            <span class="badge">100% 纯离线 · 零数据收集</span>
+            <h1>Celestia 技术支持与隐私政策</h1>
+            <p class="meta">最后更新：2026 年 12 月 11 日 · iOS &amp; iPadOS</p>
+            <p>Celestia 是一款 100% 纯离线单机星历与塔罗指引应用。所有 JPL J2000 行星计算、本命星盘、灵魂合盘与灵界档案室记录均仅保存在您的设备本地。</p>
+            <h2>支持与常见问题</h2>
+            <ul>
+                <li><strong>需要注册账号或联网吗？</strong>不需要。全部星盘运算与塔罗解读均在本地完成，不向任何服务器上传数据。</li>
+                <li><strong>如何切换语言？</strong>在「我的 → 语言切换」中可在中文、English、日本語间一键切换。</li>
+                <li><strong>如何清除本地数据？</strong>在「我的 → 缓存清理 / 存储管理」中或卸载应用即可彻底清空。</li>
+                <li><strong>联系我们：</strong> <a href="mailto:snowwolf_zdg@hotmail.com">snowwolf_zdg@hotmail.com</a></li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>隐私承诺（不收集任何数据）</h2>
+            <p><strong>本应用不收集、不传输、不存储也不共享任何个人数据。</strong>无第三方广告 SDK、无统计埋点、无云端追踪；您输入的出生信息、昵称与占卜记录仅存储于设备私有沙盒中。</p>
+        </div>
+    </div>
+</div>
+<script>
+function setLang(l, btn) {
+    document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('sec-' + l).classList.add('active');
+    if (btn) btn.classList.add('active');
+}
+(function(){
+    const nav = (navigator.language || 'en').toLowerCase();
+    const btns = document.querySelectorAll('.lang-btn');
+    if (nav.startsWith('ja')) setLang('ja', btns[1]);
+    else if (nav.startsWith('zh')) setLang('zh', btns[2]);
+})();
+</script>
 </body>
 </html>
